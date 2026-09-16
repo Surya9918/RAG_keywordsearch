@@ -52,6 +52,8 @@ Type your question in the terminal and hit enter. Type `quit` or `exit` to stop.
 
 ## How It Works
 
+![Workflow](workflow.png)
+
 1. **Document Loading:** The scripts extract text from the provided documents in the `data` folder.
 2. **Chunking:** The extracted text is split into overlapping chunks to maintain context.
 3. **Retrieval:** When you ask a question, the system uses keyword matching to find the most relevant chunks.
